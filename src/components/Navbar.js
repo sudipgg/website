@@ -1,6 +1,6 @@
 import styles from "./Navbar.module.css";
 
-export default function Navbar({ scrollToSection, projectsRef, educationRef, skillsRef, blogsRef, socialsRef, darkMode, setDarkMode }) {
+export default function Navbar({ scrollToSection, projectsRef, skillsRef, blogsRef, socialsRef, darkMode, setDarkMode }) {
     const handleThemeToggle = () => {
         setDarkMode(!darkMode);
     };
@@ -18,7 +18,6 @@ export default function Navbar({ scrollToSection, projectsRef, educationRef, ski
                         <img src={darkMode? './images/bulbOff.png': "./images/bulb.png"} alt='bulb images' className={darkMode? styles.bulbOff: styles.bulbOn} />
                     </button>
                     <button className={styles.project} onClick={() => scrollToSection(projectsRef)}>Projects</button>
-                    <button className={styles.education} onClick={() => scrollToSection(educationRef)}>Education</button>
                     <button onClick={() => scrollToSection(skillsRef)} className={styles.skill}>Skills</button>
                     <button onClick={() => scrollToSection(blogsRef)} className={styles.blog}>Blogs</button>
                     <button onClick={() => scrollToSection(socialsRef)} className={styles.social}>Socials</button>

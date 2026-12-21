@@ -5,7 +5,7 @@ import styles from './Socials.module.css';
 export default function Socials({ darkMode }){
     return (
         <>
-            <h2 className={styles.text}>Social handles:</h2>
+            <h2 className={styles.text}>Socials:</h2>
             <div className={styles.socials}>
                 <span className={darkMode? styles.firstDarkLink: styles.firstLink}>
                     <a href="https://x.com/sudip_shresth" >
