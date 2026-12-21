@@ -31,3 +31,20 @@ span:nth-child(2){
         overflow-x: hidden;
     }
 }
+.posts{
+    list-style: none;
+    padding: 2;
+    margin: 0 0 1rem 0;
+}
+.posts li{
+    margin-bottom: 0.5rem;
+}
+.date{
+    opacity: 0.6;
+    margin-right: 1rem;
+    font-size: 0.9rem;
+}
+.link{
+    padding: 2;
+    color: inherit;
+}
